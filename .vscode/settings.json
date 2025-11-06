@@ -1,0 +1,11 @@
+{
+  "runOnSave.commands": [
+    {
+      "globMatch": "src/**/*.rs",
+      // Windows 环境使用 PowerShell 脚本
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .vscode/onsave.ps1 ${fileBasename}",
+      "runIn": "backend"
+    }
+  ]
+}
+
